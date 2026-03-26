@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rythem Goyal | Digital Nexus</title>
+  <meta name="description" content="Portfolio of Rythem Goyal - CSE Undergraduate & Digital Strategist. Fusing computational logic with minimalist design aesthetics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Liquid Wipe Transitions -->
+  <div class="liquid-wipe wipe-1"></div>
+  <div class="liquid-wipe wipe-2"></div>
+  <div class="liquid-wipe wipe-3"></div>
+  
+  <div class="toast" id="copy-toast"></div>
+
+  <!-- Background Canvas for Mesh/Particles -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar reveal active">
+    <div class="logo"><a href="#hero">Rythem Goyal<span style="color:var(--text-main)">.</span></a></div>
+    <div class="nav-links">
+      <ul class="nav-list">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#brand-lab" class="nav-link">Brands</a></li>
+        <li><a href="#social" class="nav-link">Social</a></li>
+      </ul>
+      <a href="Rythem_Goyal_CV.pdf" download class="nav-resume interactive-hover">
+        <svg fill="currentColor" viewBox="0 0 24 24" width="16" height="16" style="margin-top:-2px"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+        Download CV
+      </a>
+    </div>
+  </nav>
+
+  <main class="content-wrapper">
+    <!-- Original Minimalist Hero Section -->
+    <section id="hero" class="section intro-hero reveal">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="greeting">Hello, I'm</span>
+            <span class="name highlight">Rythem Goyal</span>
+          </h1>
+          <h2 class="hero-subtitle">Digital Strategist & Developer</h2>
+          <p class="hero-description">
+            Fusing computational logic with minimalist design aesthetics to craft elegant digital experiences.
+          </p>
+          <div class="hero-cta">
+            <a href="#bento" class="btn primary">View Details</a>
+            <a href="#projects" class="btn secondary">View Projects</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="profile.jpg" alt="Rythem Goyal" class="hero-image" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23121f33\'/></svg>'">
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Grid Section -->
+    <section id="bento" class="section bento-hero reveal">
+      <div class="bento-container">
+        
+        <!-- Left Card -->
+        <div class="bento-card bento-left glass-card">
+          <div class="bento-header">
+            <h1 class="bento-name">Rythem <span class="cursive-name">Goyal</span></h1>
+            <p class="bento-location">
+              <svg style="display:inline; margin-right:4px; margin-bottom:2px;" fill="currentColor" width="10" height="10" viewBox="0 0 24 24"><path d="M12 0c-4.198 0-8 3.403-8 7.602 0 4.198 3.469 9.21 8 16.398 4.531-7.188 8-12.2 8-16.398 0-4.199-3.801-7.602-8-7.602zm0 11c-1.657 0-3-1.343-3-3s1.343-3 3-3 3 1.343 3 3-1.343 3-3 3z"/></svg>
+              JAIPUR, IN &bull; 01:37 AM
+            </p>
+          </div>
+          <div class="fan-images">
+            <div class="fan-img img-1"><img src="bento-1.jpg" alt="Bento Left" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%23121f33\'/></svg>'"></div>
+            <div class="fan-img img-2"><img src="bento-2.jpg" alt="Bento Center" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%231a2942\'/></svg>'"></div>
+            <div class="fan-img img-3"><img src="bento-3.jpg" alt="Bento Right" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100%\' height=\'100%\'><rect width=\'100%\' height=\'100%\' fill=\'%230f1a2b\'/></svg>'"></div>
+          </div>
+          <div class="bento-socials">
+            <a href="https://linkedin.com/in/rythemgoyal" target="_blank" class="hover-accent"><svg fill="currentColor" viewBox="0 0 24 24" width="20" height="20"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+            <a href="https://github.com/Rythem-Lab" target="_blank" class="hover-accent"><svg fill="currentColor" viewBox="0 0 24 24" width="20" height="20"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Middle Card -->
+        <div class="bento-card bento-middle glass-card">
+          <div class="middle-top">
+            <span class="sub-label">
+              <svg style="display:inline; margin-right:6px; margin-bottom:2px;" fill="none" stroke="currentColor" width="12" height="12" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+              DETAIL - DRIVEN UI
+            </span>
+            <div class="philosophy-tags">
+              <span class="sub-label">PHILOSOPHY +</span>
+              <div class="tags-group">
+                <span class="tag">Motion</span>
+                <span class="tag">Type</span>
+                <span class="tag">Feedback</span>
+                <span class="tag">Craft</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="middle-content">
+            <h1 class="main-heading">Interfaces<br><span class="cursive-heading">you can feel.</span></h1>
+            <p class="main-desc">I sweat spacing, timing, and feedback &mdash; the tiny stuff.</p>
+            
+            <div class="micro-interactions">
+              <h4>Micro-interactions</h4>
+              <p>Subtle movement that confirms intent &mdash; never distracting.</p>
+            </div>
+          </div>
+          
+          <!-- Decorative curve or geometric element (Clock placeholder) -->
+          <div class="bento-decorator">
+            <div class="geo-ring ring-1">
+              <div class="geo-tick" style="transform: rotate(0deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(30deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(60deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(90deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(120deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(150deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(180deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(210deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(240deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(270deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(300deg);"><div class="tick-line"></div></div>
+              <div class="geo-tick" style="transform: rotate(330deg);"><div class="tick-line"></div></div>
+            </div>
+            <div class="geo-ring ring-2"></div>
+            <div class="geo-ring ring-3"></div>
+            
+            <div class="clock-numbers">
+              <span style="top: 10%; left: 50%; transform: translate(-50%, -50%);">24</span>
+              <span style="top: 50%; right: 10%; transform: translate(50%, -50%);">06</span>
+              <span style="bottom: 10%; left: 50%; transform: translate(-50%, 50%);">12</span>
+              <span style="top: 50%; left: 10%; transform: translate(-50%, -50%);">18</span>
+            </div>
+            
+            <div class="clock-hand"></div>
+          </div>
+        </div>
+
+        <!-- Right Card -->
+        <div class="bento-card bento-right glass-card">
+          <div class="right-header-row">
+            <div class="ambient-circle"></div>
+            <div class="right-top-badge">
+              <div class="status-dot"></div>
+              <span>Available for work</span>
+            </div>
+          </div>
+          
+          <div class="right-hero">
+            <h2 class="build-heading">LET'S BUILD<br>SOMETHING<br><span class="cursive-subheading">that actually works.</span></h2>
+          </div>
+          
+          <div class="right-contact">
+            <h3 class="contact-email cursor-pointer" onclick="document.getElementById('bento-copy-toast').classList.add('show'); navigator.clipboard.writeText('shikharprakhar@gmail.com'); setTimeout(() => document.getElementById('bento-copy-toast').classList.remove('show'), 3000)">
+              <svg style="display:inline; margin-right:8px; margin-bottom:4px;" fill="none" stroke="currentColor" width="20" height="20" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2l10 6.5v11L12 22 2 19.5v-11L12 2z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v20"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.5 8.5L12 14l9.5-5.5"></path></svg>
+              shikharprakhar@gmail.com
+            </h3>
+            <p class="copy-hint" style="margin-left:auto;margin-right:auto;">TAP TO COPY EMAIL</p>
+          </div>
+          
+          <a href="#social" class="connect-btn">CONNECT NOW &nearr;</a>
+        </div>
+      </div>
+      <div class="toast" id="bento-copy-toast" style="bottom:2rem; left:50%; transform:translateX(-50%) translateY(100px); background:var(--text-main); color:var(--primary-bg); padding:1rem 2rem; border-radius:50px; position:fixed; z-index:99999; font-weight:bold; transition:all 0.4s;">Email Copied!</div>
+    </section>
+
+    <!-- Experience Section (Timeline) -->
+    <section id="experience" class="section experience-section reveal">
+      <header class="section-header">
+        <h2>Experience</h2>
+      </header>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-panel interactive-hover">
+            <h3>Techlycodes</h3>
+            <span class="timeline-date">Relevant Timeline</span>
+            <p>Digital strategy and development for tech-forward solutions.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-panel interactive-hover">
+            <h3>Digital My Class</h3>
+            <span class="timeline-date">Relevant Timeline</span>
+            <p>Driving educational technology through innovative digital integration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section reveal">
+      <header class="section-header">
+        <h2>Projects</h2>
+      </header>
+      
+      <div class="glass-card feature-wide p-0 flex flex-col md:flex-row overflow-hidden project-feature" style="padding:0;">
+        <!-- Text Content -->
+        <div class="p-8 flex flex-col justify-center gap-4 bg-gradient-to-r from-primary to-transparent z-10" style="padding:2rem; width:50%;">
+          <span class="project-overline text-accent text-sm font-mono tracking-widest uppercase" style="color:var(--accent); font-family:monospace; font-size:0.8rem; letter-spacing:0.1em; text-transform:uppercase;">Featured Project</span>
+          <h2 class="text-3xl font-bold mb-2">HDIMS</h2>
+          <div class="flex flex-wrap gap-2 pt-2 mb-4">
+            <span class="badge">React</span>
+            <span class="badge">Node.js</span>
+            <span class="badge">PostgreSQL</span>
+            <span class="badge">Docker</span>
+          </div>
+          <p class="text-muted leading-relaxed mb-4">
+            <strong>Problem:</strong> Legacy health data systems suffered from bottlenecks and interoperability issues.<br><br>
+            <strong>Solution:</strong> Engineered a HIPAA-compliant, multi-tenant microservices architecture capable of rapid query scaling and data encryption.
+          </p>
+          <div class="action-buttons flex gap-4">
+            <a href="#" class="btn-outline">Live Demo</a>
+            <a href="#" class="btn-outline">GitHub Repo</a>
+          </div>
+        </div>
+        
+        <!-- Architecture Diagram Visual -->
+        <div class="bg-cover bg-center relative group" style="width:50%; background-image:url('https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&q=80');">
+          <div style="position:absolute; inset:0; background:rgba(18,31,51,0.5);"></div>
+          <div class="absolute inset-0 flex items-center justify-center z-10 transition-transform duration-500 group-hover:scale-110" style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; z-index:10; transition: transform 0.5s;">
+            <div class="glass-panel text-center">
+              <span class="font-mono text-sm">[ Architecture Breakdown ]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Lab Section -->
+    <section id="brand-lab" class="section brand-section reveal">
+      <header class="section-header">
+        <h2>The Brand Lab</h2>
+      </header>
+      <div class="gallery-grid-2x2">
+        <div class="gallery-item glass-card interactive-hover">
+          <div class="gallery-image kashi-naturals"></div>
+          <div class="gallery-caption flex justify-between items-end">
+            <div>
+              <h3>Kashi Naturals</h3>
+              <p>Visual Identity & Digital Strategy</p>
+            </div>
+            <a href="#" class="explore-btn text-accent hidden group-hover:flex">Explore &rarr;</a>
+          </div>
+        </div>
+        
+        <div class="gallery-item glass-card interactive-hover">
+          <div class="gallery-image mannat-heights"></div>
+          <div class="gallery-caption flex justify-between items-end">
+            <div>
+              <h3>Mannat Heights</h3>
+              <p>Real Estate Digital Branding</p>
+            </div>
+            <a href="#" class="explore-btn text-accent hidden group-hover:flex">Explore &rarr;</a>
+          </div>
+        </div>
+        
+        <div class="gallery-item glass-card interactive-hover">
+          <div class="gallery-image folkkart"></div>
+          <div class="gallery-caption flex justify-between items-end">
+            <div>
+              <h3>Folkkart</h3>
+              <p>E-commerce Synthesis & Design</p>
+            </div>
+            <a href="#" class="explore-btn text-accent hidden group-hover:flex">Explore &rarr;</a>
+          </div>
+        </div>
+        
+        <div class="gallery-item glass-card interactive-hover">
+          <div class="gallery-image srtc"></div>
+          <div class="gallery-caption flex justify-between items-end">
+            <div>
+              <h3>SRTC</h3>
+              <p>Logistics Dashboard & Identity</p>
+            </div>
+            <a href="#" class="explore-btn text-accent hidden group-hover:flex">Explore &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Section -->
+    <section id="social" class="section social-section reveal">
+      <header class="section-header">
+        <h2>Social Profiles</h2>
+      </header>
+      
+      <div class="social-grid">
+        <a href="https://github.com/Rythem-Lab" target="_blank" class="social-card glass-card hover-border-gray">
+          <div class="social-icon">💻</div>
+          <div>
+            <h3>GitHub</h3>
+            <p>Open-source repos, architecture experiments, contribution history.</p>
+          </div>
+        </a>
+        
+        <a href="https://leetcode.com/u/Rythem1806" target="_blank" class="social-card glass-card hover-border-yellow">
+          <div class="social-icon">🧩</div>
+          <div>
+            <h3>LeetCode</h3>
+            <p>Algorithm practice, data structures, problem-solving streaks.</p>
+          </div>
+        </a>
+        
+        <a href="https://www.linkedin.com/in/rythem-goyal1806/" target="_blank" class="social-card glass-card hover-border-blue">
+          <div class="social-icon">💼</div>
+          <div>
+            <h3>LinkedIn</h3>
+            <p>Professional timeline, industry insights, network.</p>
+          </div>
+        </a>
+        
+        <a href="https://instagram.com/rythem._.18" target="_blank" class="social-card glass-card hover-border-pink">
+          <div class="social-icon">📸</div>
+          <div>
+            <h3>Instagram</h3>
+            <p>Creative process, behind-the-scenes, personal brand.</p>
+          </div>
+        </a>
+        
+        <div class="contact-card glass-card hover-border-accent" style="display:flex; flex-direction:column; padding:2rem;">
+          <h3 style="margin-bottom:1rem;font-size:1.5rem;">Send a Message</h3>
+          <p style="margin-bottom:1.5rem;color:var(--text-muted);font-size:0.9rem;">Fill out the form below and it will securely save to the database.</p>
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="Your message here..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="submit-btn" id="submit-btn" style="margin-top:0.5rem;padding:1rem 2rem;border:none;border-radius:8px;font-weight:800;font-size:0.9rem;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;background:var(--text-main);color:var(--primary-bg);transition:all 0.3s ease;">Send Message</button>
+            <div id="form-status" class="form-status" style="font-size:0.85rem;margin-top:0.5rem;text-align:center;font-weight:600;min-height:20px;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <style>
+    .cursor-pointer { cursor: pointer; }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 9999px;
+      font-family: monospace;
+      font-size: 0.75rem;
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+    .btn-outline:hover { background: rgba(192, 192, 192, 0.2); }
+    .hover-border-gray:hover { border-color: #f3f4f6; }
+    .hover-border-yellow:hover { border-color: #eab308; }
+    .hover-border-blue:hover { border-color: #3b82f6; }
+    .hover-border-pink:hover { border-color: #ec4899; }
+    .hover-border-accent:hover { border-color: var(--accent); }
+    
+    .social-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .social-card { display: flex; align-items: flex-start; gap: 1.5rem; padding: 1.5rem; }
+    .social-card h3 { margin-bottom: 0.5rem; }
+    .social-icon { font-size: 2rem; }
+    .contact-card { grid-column: span 2; }
+    
+    .project-feature { display:flex; flex-direction:row; }
+    @media (max-width: 900px) {
+      .social-grid { grid-template-columns: 1fr; }
+      .contact-card { grid-column: span 1; }
+      .project-feature { flex-direction: column !important; }
+      .project-feature > div { width: 100% !important; min-height: 300px; }
+    }
+  </style>
+
+  <script src="main.js"></script>
+</body>
+</html>
